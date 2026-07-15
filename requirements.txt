@@ -1,0 +1,5 @@
+fastai
+torch
+torchvision
+ipywidgets
+voila
